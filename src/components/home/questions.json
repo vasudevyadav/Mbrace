@@ -1,0 +1,94 @@
+[
+  {
+    "id": "wc",
+    "items": [
+      {
+        "question": "At what age should a woman first see a gynaecologist?",
+        "answer": "There is no fixed age. Anyone with a concern can see a gynaecologist, including teenagers with period problems. Many women also begin routine check-ups in early adulthood. Your doctor will suggest a schedule that suits your age and health."
+      },
+      {
+        "question": "How do I book a gynaecologist appointment in Hyderabad?",
+        "answer": "Call +91 93906 34074 or visit M'Brace at LB Nagar or King Koti. Tell the team your concern, and they will book you with a suitable doctor. Bring any previous reports to your first visit."
+      },
+      {
+        "question": "When should I start preconception counselling?",
+        "answer": "Start a few months before you plan to conceive. Preconception counselling is a medical talk with your gynaecologist to prepare for pregnancy. You review your health history, current medicines and any concerns, so your doctor can guide your preparation."
+      },
+      {
+        "question": "How long should I try before seeing a doctor?",
+        "answer": "If you are under 35, see a doctor after a year of trying without pregnancy. If you are 35 or older, see one after six months. Earlier is fine if your periods are irregular or you have known health concerns. Your gynaecologist can start tests or refer you to fertility care."
+      },
+      {
+        "question": "At what age does menopause usually start?",
+        "answer": "Natural menopause usually happens in the mid-to-late 40s or early 50s. Menopause means your periods have stopped for 12 months in a row. Some women notice irregular periods and other changes for a few years before that."
+      },
+      {
+        "question": "What is laparoscopic (keyhole) surgery?",
+        "answer": "Laparoscopic surgery is an operation done through a few small cuts instead of one large cut. The surgeon uses a thin camera and fine instruments. In robotic-assisted surgery, the surgeon controls those instruments with robotic support. M'Brace offers laparoscopic surgery in Hyderabad, and your doctor decides whether it suits your condition."
+      }
+    ]
+  },
+  {
+    "id": "pb",
+    "items": [
+      {
+        "question": "When should I book my first pregnancy check-up?",
+        "answer": "Book a visit as soon as your home test is positive or your period is late. Early visits help your doctor confirm the pregnancy, check your health and plan the scans and tests you need."
+      },
+      {
+        "question": "How many scans will I need during pregnancy?",
+        "answer": "Most pregnancies need a few routine scans at set stages, such as an early dating scan and a detailed anomaly scan. Your obstetrician will tell you which scans you need and when, based on your health and your baby's growth."
+      },
+      {
+        "question": "Can I choose between normal delivery and C-section?",
+        "answer": "Your doctor will discuss the safest option for you and your baby. Many women can plan for a normal birth, and a C-section is advised when it is medically safer. You can talk through your wishes at your antenatal visits."
+      },
+      {
+        "question": "What should I bring to the hospital for delivery?",
+        "answer": "Bring your ID, pregnancy file and reports, comfortable clothes, toiletries and baby essentials such as clothes, nappies and a blanket. The team can give you a checklist during your later antenatal visits."
+      }
+    ]
+  },
+  {
+    "id": "cc",
+    "items": [
+      {
+        "question": "When should my newborn have the first check-up?",
+        "answer": "Newborns are usually checked soon after birth and again in the first week or two. Your paediatrician will set a schedule for growth checks and vaccinations during the first year."
+      },
+      {
+        "question": "Which vaccines does my baby need in the first year?",
+        "answer": "Babies receive several vaccines in the first year, given on a set schedule. Your paediatrician will share the schedule, explain each vaccine and remind you of upcoming doses."
+      },
+      {
+        "question": "What is the NICU and when is a baby admitted?",
+        "answer": "The NICU is a special unit for newborns who need extra care, for example babies born early, with low birth weight or with breathing or feeding difficulties. The team explains the reason for admission and keeps parents updated."
+      },
+      {
+        "question": "When should I bring my child to the emergency?",
+        "answer": "Come in straight away for breathing difficulty, a seizure, very high or persistent fever in a young baby, dehydration, unusual drowsiness or a serious injury. If you are unsure, call the hospital for advice."
+      }
+    ]
+  },
+  {
+    "id": "fc",
+    "items": [
+      {
+        "question": "How long should we try before seeing a fertility specialist?",
+        "answer": "If you are under 35, see a doctor after a year of trying. If you are 35 or older, see one after six months. Come earlier if periods are irregular or there is a known health concern."
+      },
+      {
+        "question": "What tests are done at the first fertility visit?",
+        "answer": "Your doctor reviews your history and may suggest blood tests, an ultrasound and a semen analysis for the male partner. These help find the cause and the right treatment."
+      },
+      {
+        "question": "What is the difference between IUI and IVF?",
+        "answer": "In IUI, prepared sperm is placed in the uterus around ovulation. In IVF, eggs are collected and fertilised in the lab, and an embryo is placed in the uterus. Your specialist will suggest what suits your situation."
+      },
+      {
+        "question": "Is egg freezing an option for me?",
+        "answer": "Egg freezing can help women who wish to delay pregnancy or who need treatment that may affect fertility. A consultation and a few tests help your doctor explain whether it is suitable for you."
+      }
+    ]
+  }
+]
