@@ -1,0 +1,152 @@
+[
+  {
+    "href": "/fertility-care",
+    "label": "Fertility Evaluation",
+    "group": "Fertility Care"
+  },
+  {
+    "href": "/fertility-care",
+    "label": "Male Fertility Care",
+    "group": "Fertility Care"
+  },
+  {
+    "href": "/fertility-care",
+    "label": "Ovulation Tracking",
+    "group": "Fertility Care"
+  },
+  {
+    "href": "/fertility-care",
+    "label": "Embryology Support",
+    "group": "Fertility Care"
+  },
+  {
+    "href": "/fertility-care",
+    "label": "IVF: In vitro fertilisation",
+    "group": "Fertility Care"
+  },
+  {
+    "href": "/fertility-care",
+    "label": "IUI: Intrauterine insemination",
+    "group": "Fertility Care"
+  },
+  {
+    "href": "/fertility-care",
+    "label": "ICSI: Intracytoplasmic sperm injection",
+    "group": "Fertility Care"
+  },
+  {
+    "href": "/fertility-care",
+    "label": "Egg Freezing",
+    "group": "Fertility Care"
+  },
+  {
+    "href": "/pregnancy-birth-support",
+    "label": "Antenatal Check-ups",
+    "group": "Pregnancy & Birth Support"
+  },
+  {
+    "href": "/pregnancy-birth-support",
+    "label": "Nutrition Guidance",
+    "group": "Pregnancy & Birth Support"
+  },
+  {
+    "href": "/pregnancy-birth-support",
+    "label": "Fetal Medicine",
+    "group": "Pregnancy & Birth Support"
+  },
+  {
+    "href": "/pregnancy-birth-support",
+    "label": "4D Ultrasound",
+    "group": "Pregnancy & Birth Support"
+  },
+  {
+    "href": "/pregnancy-birth-support",
+    "label": "Advanced LDR Rooms",
+    "group": "Pregnancy & Birth Support"
+  },
+  {
+    "href": "/pregnancy-birth-support",
+    "label": "Sterile Operation Theatres",
+    "group": "Pregnancy & Birth Support"
+  },
+  {
+    "href": "/pregnancy-birth-support",
+    "label": "Robotic Surgery",
+    "group": "Pregnancy & Birth Support"
+  },
+  {
+    "href": "/pregnancy-birth-support",
+    "label": "High-Risk Pregnancy Support",
+    "group": "Pregnancy & Birth Support"
+  },
+  {
+    "href": "/womens-care",
+    "label": "Gynaecology",
+    "group": "Women's Care"
+  },
+  {
+    "href": "/womens-care",
+    "label": "Preventive Women's Health Packages",
+    "group": "Women's Care"
+  },
+  {
+    "href": "/womens-care",
+    "label": "Preconception Counselling",
+    "group": "Women's Care"
+  },
+  {
+    "href": "/womens-care",
+    "label": "Maternity Care",
+    "group": "Women's Care"
+  },
+  {
+    "href": "/womens-care",
+    "label": "High-Risk Pregnancy Care",
+    "group": "Women's Care"
+  },
+  {
+    "href": "/womens-care",
+    "label": "Laparoscopic Surgery",
+    "group": "Women's Care"
+  },
+  {
+    "href": "/womens-care",
+    "label": "Menopause Care",
+    "group": "Women's Care"
+  },
+  {
+    "href": "/womens-care",
+    "label": "Women's Wellness Support",
+    "group": "Women's Care"
+  },
+  {
+    "href": "/child-care",
+    "label": "Paediatrics & Neonatology",
+    "group": "Child Care"
+  },
+  {
+    "href": "/child-care",
+    "label": "Developmental Paediatrics",
+    "group": "Child Care"
+  },
+  {
+    "href": "/child-care",
+    "label": "NICU: Neonatal Intensive Care",
+    "group": "Child Care"
+  },
+  {
+    "href": "/child-care",
+    "label": "PICU: Paediatric Intensive Care",
+    "group": "Child Care"
+  },
+  {
+    "href": "/child-care",
+    "label": "Paediatric Surgery",
+    "group": "Child Care"
+  },
+  {
+    "href": "/child-care",
+    "label": "Paediatric Emergency",
+    "group": "Child Care"
+  }
+]

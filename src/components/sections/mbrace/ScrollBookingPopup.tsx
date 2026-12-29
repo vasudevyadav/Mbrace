@@ -22,7 +22,7 @@ export default function ScrollBookingPopup() {
   const isAdmin = pathname?.startsWith("/admin") ?? false;
 
   useEffect(() => {
-    if (isAdmin) return;
+    if (isAdmin || pathname === "/") return;
     try {
       if (sessionStorage.getItem(SESSION_KEY)) return;
     } catch {
