@@ -5,20 +5,13 @@
     "initials": "",
     "qualification": "MBBS, DGO, DNB",
     "speciality": "Obstetrics & Gynaecology · 35+ Years",
-    "expertise": [
-      "Obstetrics",
-      "Gynaecology",
-      "Fertility"
-    ],
+    "expertise": ["Obstetrics", "Gynaecology", "Fertility"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "wc",
-      "pb"
-    ],
+    "categories": ["wc", "pb"],
     "location": "lb",
     "keywords": "dr k vasundhara obstetrics & gynaecology obstetrics gynaecology fertility"
   },
@@ -38,10 +31,7 @@
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "wc",
-      "pb"
-    ],
+    "categories": ["wc", "pb"],
     "location": "lb",
     "keywords": "dr kolluru vasavi obstetrics & gynaecology laparoscopic surgery robotic surgery high-risk pregnancy"
   },
@@ -51,20 +41,13 @@
     "initials": "",
     "qualification": "MBBS, MD",
     "speciality": "Obstetrics & Gynaecology · 15+ Years",
-    "expertise": [
-      "Laparoscopic Surgery",
-      "Robotic Surgery",
-      "Fertility"
-    ],
+    "expertise": ["Laparoscopic Surgery", "Robotic Surgery", "Fertility"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "wc",
-      "pb"
-    ],
+    "categories": ["wc", "pb"],
     "location": "lb",
     "keywords": "dr b menaka obstetrics & gynaecology laparoscopic surgery robotic surgery fertility"
   },
@@ -74,20 +57,13 @@
     "initials": "",
     "qualification": "MBBS, DGO, DNB",
     "speciality": "Obstetrics & Gynaecology · 17+ Years",
-    "expertise": [
-      "Laparoscopic Surgery",
-      "Robotic Surgery",
-      "Pregnancy Care"
-    ],
+    "expertise": ["Laparoscopic Surgery", "Robotic Surgery", "Pregnancy Care"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "wc",
-      "pb"
-    ],
+    "categories": ["wc", "pb"],
     "location": "lb",
     "keywords": "dr a prasanna latha obstetrics & gynaecology laparoscopic surgery robotic surgery pregnancy care"
   },
@@ -97,19 +73,13 @@
     "initials": "",
     "qualification": "MBBS, MD, DGO",
     "speciality": "Fertility & Gynaecology · 25+ Years",
-    "expertise": [
-      "Infertility",
-      "Obstetrics",
-      "Gynaecology"
-    ],
+    "expertise": ["Infertility", "Obstetrics", "Gynaecology"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "fc"
-    ],
+    "categories": ["fc"],
     "location": "lb",
     "keywords": "dr archana dinesh bidla fertility & gynaecology infertility obstetrics gynaecology"
   },
@@ -119,18 +89,13 @@
     "initials": "RS",
     "qualification": "MBBS, DNB (Paediatrics), FNNF",
     "speciality": "Paediatrics & Neonatology · 15+ Years",
-    "expertise": [
-      "Newborn Care",
-      "Neonatology"
-    ],
+    "expertise": ["Newborn Care", "Neonatology"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr r v soujanya paediatrics & neonatology newborn care neonatology"
   },
@@ -140,18 +105,13 @@
     "initials": "KC",
     "qualification": "MBBS, DNB (Paed), PGPN (Boston), IDPCCM",
     "speciality": "Paediatric Intensive Care · 18+ Years",
-    "expertise": [
-      "PICU",
-      "Paediatrics"
-    ],
+    "expertise": ["PICU", "Paediatrics"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr kanchan s channawar paediatric intensive care picu paediatrics"
   },
@@ -161,18 +121,13 @@
     "initials": "",
     "qualification": "",
     "speciality": "Paediatrics & Neonatology",
-    "expertise": [
-      "Newborn Care",
-      "Neonatology"
-    ],
+    "expertise": ["Newborn Care", "Neonatology"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr bhargavi paediatrics & neonatology newborn care neonatology"
   },
@@ -182,18 +137,13 @@
     "initials": "SR",
     "qualification": "MD (Paediatrics), DCH",
     "speciality": "Paediatrics · 25+ Years",
-    "expertise": [
-      "Paediatrics",
-      "Child Health"
-    ],
+    "expertise": ["Paediatrics", "Child Health"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr s narasimha rao paediatrics paediatrics child health"
   },
@@ -203,17 +153,13 @@
     "initials": "ST",
     "qualification": "",
     "speciality": "Paediatrics · 25+ Years",
-    "expertise": [
-      "Paediatrics"
-    ],
+    "expertise": ["Paediatrics"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr suresh r j thomas paediatrics paediatrics"
   },
@@ -223,18 +169,13 @@
     "initials": "JR",
     "qualification": "MS, FLCH",
     "speciality": "Paediatric Ophthalmology · 11+ Years",
-    "expertise": [
-      "Vitreoretina",
-      "ROP"
-    ],
+    "expertise": ["Vitreoretina", "ROP"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr j kavya rao paediatric ophthalmology vitreoretina rop"
   },
@@ -244,18 +185,13 @@
     "initials": "GS",
     "qualification": "MS, MCh (Paed Surgery), FMAS",
     "speciality": "Paediatric Surgery · 20+ Years",
-    "expertise": [
-      "Paediatric Surgery",
-      "Gastroenterology"
-    ],
+    "expertise": ["Paediatric Surgery", "Gastroenterology"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr g satyanarayana paediatric surgery paediatric surgery gastroenterology"
   },
@@ -265,17 +201,13 @@
     "initials": "K",
     "qualification": "MBBS, MD (Paediatrics)",
     "speciality": "Paediatrics · 5+ Years",
-    "expertise": [
-      "Paediatrics"
-    ],
+    "expertise": ["Paediatrics"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr kiranmayee paediatrics paediatrics"
   },
@@ -285,17 +217,13 @@
     "initials": "KK",
     "qualification": "",
     "speciality": "Paediatric Neurology",
-    "expertise": [
-      "Child Neurology"
-    ],
+    "expertise": ["Child Neurology"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr keerthi kundani paediatric neurology child neurology"
   },
@@ -305,17 +233,13 @@
     "initials": "VP",
     "qualification": "",
     "speciality": "Developmental Paediatrics",
-    "expertise": [
-      "Child Development"
-    ],
+    "expertise": ["Child Development"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr vishnu priya developmental paediatrics child development"
   },
@@ -325,17 +249,13 @@
     "initials": "A",
     "qualification": "",
     "speciality": "Paediatric Orthopaedics",
-    "expertise": [
-      "Bones & Joints"
-    ],
+    "expertise": ["Bones & Joints"],
     "details": [
       "LB Nagar",
       "English, Hindi, Telugu",
       "Mon – Sat · 10:00 AM – 5:00 PM"
     ],
-    "categories": [
-      "cc"
-    ],
+    "categories": ["cc"],
     "location": "lb",
     "keywords": "dr arjun paediatric orthopaedics bones & joints"
   }

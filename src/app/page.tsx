@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import HomeV9 from "./HomeV9";
+import HomePage from "@/components/home/HomePage";
 import { getPageSeo } from "@/lib/queries";
 
 // Public content can be served from the route cache. Admin mutations already
@@ -12,5 +12,5 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default function Home() {
-  return <HomeV9 />;
+  return <HomePage />;
 }
